@@ -1,4 +1,4 @@
-#' NHANES 2009-2012 with adjusted weighting
+#' NHANES 2009-2012 data 
 #' 
 #' This is survey data collected by the US National Center for Health Statistics
 #' (NCHS) which has conducted a series of health and nutrition surveys since the
@@ -41,7 +41,7 @@
 #' @section NHANES warning:
 #' The following warning comes directly from the NHANES web site:
 #' 
-#' For NHANES datasets, the use of sampling weights and sample design variables 
+#' For NHANES dataset, the use of sampling weights and sample design variables 
 #' is recommended for all analyses because the sample design is a clustered design 
 #' and incorporates differential probabilities of selection.  
 #' If you fail to account for the sampling parameters, you may obtain biased estimates 
@@ -57,11 +57,11 @@
 #' found on the following NHANES websites 
 #' \itemize{
 #' \item
-#' \url{http://www.cdc.gov/nchs/nhanes.htm},
+#' \url{https://www.cdc.gov/nchs/nhanes/index.html},
 #' \item
-#' \url{http://wwwn.cdc.gov/nchs/nhanes/search/nhanes11_12.aspx}, and 
+#' \url{https://wwwn.cdc.gov/nchs/nhanes/search/datapage.aspx?Component=Demographics&CycleBeginYear=2009}, and 
 #' \item
-#' \url{http://wwwn.cdc.gov/nchs/nhanes/search/nhanes09_10.aspx}.
+#' \url{https://wwwn.cdc.gov/nchs/nhanes/search/datapage.aspx?Component=Demographics&CycleBeginYear=2011}.
 #' }
 #' 
 #' @source
@@ -76,7 +76,7 @@
 #' population of the United States".  
 #' NHANES, (American National Health
 #' and Nutrition Examination surveys), use complex survey designs (see
-#' http://www.cdc.gov/nchs/data/series/sr_02/sr02_162.pdf) that oversample certain
+#' https://www.cdc.gov/nchs/data/series/sr_02/sr02_162.pdf) that oversample certain
 #' subpopulations like racial minorities. Naive analysis of the original NHANES
 #' data can lead to mistaken conclusions. The percentages of people from each
 #' racial group in the data, for example, are quite different from the way they
@@ -105,10 +105,13 @@
 #'   
 #' @section Demographic Variables:
 #' For more information on these demographic variables, see
-#' \url{http://www.cdc.gov/nchs/nhanes/nhanes2009-2010/DEMO_F.htm} or
-#' \url{http://www.cdc.gov/nchs/nhanes/nhanes2011-2012/DEMO_G.htm}.
+#' \url{https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/overview.aspx?BeginYear=2009}, and 
+#' \url{https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/overview.aspx?BeginYear=2011}.
 #' \describe{
-#' 	\item{Gender}{Gender (sex) of study participant	coded as \code{male} or \code{female}}
+#' 	\item{Sex}{Sex of study participant	coded as \code{male} or \code{female}}
+#'  \item{SexOrientation}{participant's sexual orientation (self-described).    
+#'    Reported for participants aged 18 to 59 years.
+#'    One of \code{Heterosexual}, \code{Homosexual}, \code{Bisexual}.}
 #' 	\item{Age}{Age in years at screening of study participant.  Note:  Subjects 80 years or older were
 #' 	  recorded as 80.}
 #' 	\item{AgeDecade}{Categorical variable derived from age with levels \code{0-9}, \code{10-19}, \dots \code{70+}}	
@@ -117,7 +120,7 @@
 #' 	  participants aged 0 to 2 years for 2011 to 2012 data.} 
 #' 	\item{Race1}{Reported race of study participant: Mexican, Hispanic, White, Black, or Other.}
 #' 	\item{Race3}{Reported race of study participant, including non-Hispanic Asian category:
-#' 		Mexican, Hispanic, White, Black, Asian, or Other.  Not availale for 2009-10.}
+#' 		Mexican, Hispanic, White, Black, Asian, or Other.  Not available for 2009-10.}
 #' 	\item{Education}{Educational level of study participant Reported for participants aged 20 years or older.
 #' 		One of \code{8thGrade}, \code{9-11thGrade}, \code{HighSchool}, \code{SomeCollege}, or \code{CollegeGrad}.}
 #'     \item{MaritalStatus}{Marital status of study participant.  Reported for participants aged 20 years or older.
@@ -139,8 +142,8 @@
 #' 
 #' @section Physical Measurements:
 #' For more information on body measurements, see 
-#' \url{http://www.cdc.gov/nchs/nhanes/nhanes2009-2010/BMX_F.htm} and 
-#' \url{http://www.cdc.gov/nchs/nhanes/nhanes2011-2012/BMX_G.htm}.
+#' \url{https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BMX_F.htm} and
+#' \url{https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/BMX_G.htm}.
 #' \describe{
 #' \item{Weight}{Weight in kg}
 #' \item{Length}{Recumbent length in cm. Reported for participants aged 0 - 3 years.
@@ -176,12 +179,12 @@
 #' }
 #' @section Health Variables:
 #' For more information on these variables, see
-#' \url{http://www.cdc.gov/nchs/nhanes/nhanes2009-2010/HDL_F.htm} or
-#' \url{http://www.cdc.gov/nchs/nhanes/nhanes2011-2012/HDL_G.htm}.
+#' \url{https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/HDL_F.htm} or 
+#' \url{https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/HDL_G.htm}.
 #' \describe{
-#' \item{DirectChol}{Direct HDL cholesterol in mmol/L.
+#' \item{DirectChol}{Direct cholesterol in mmol/L.
 #'       Reported for participants aged 6 years or older.}
-#' \item{TotChol}{Total HDL cholesterol in mmol/L.
+#' \item{TotChol}{Total cholesterol in mmol/L.
 #'       Reported for participants aged 6 years or older.}
 #' \item{UrineVol1}{Urine volume in mL -- first test.
 #'       Reported for participants aged 6 years or older.}
@@ -247,8 +250,8 @@
 #' }
 #' @section Lifestyle Variables:
 #' More information about these variables is available at
-#' \url{http://www.cdc.gov/nchs/nhanes/nhanes2009-2010/SMQ_F.htm} or 
-#' \url{http://www.cdc.gov/nchs/nhanes/nhanes2011-2012/SMQ_G.htm}.
+#' \url{https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/SMQ_F.htm} or 
+#' \url{https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SMQ_G.htm}.
 #' \describe{
 #' \item{PhysActive}{Participant does moderate or vigorous-intensity sports, fitness or recreational 
 #' activities (Yes or No).  Reported for participants 12 years or older.}
@@ -284,7 +287,7 @@
 #' Reported for participants aged 20 years or older.}
 #' \item{Marijuana}{Participant has tried marijuana. Reported for participants aged 18 to 59 years as
 #' \code{Yes} or \code{No}.}
-#' \code{AgeFirstMarij}{Age participant first tried marijuana. Reported for participants aged 18 to 59 years.}
+#' \item{AgeFirstMarij}{Age participant first tried marijuana. Reported for participants aged 18 to 59 years.}
 #' \item{RegularMarij}{Participant has been/is a regular marijuana user (used at least once a month for a year).
 #'  Reported for participants aged 18 to 59 years as \code{Yes} or \code{No}.}
 #' \item{AgeRegMarij}{Age of participant when first started regularly using marijuana. 
@@ -301,25 +304,16 @@
 #' the past 12 months. Reported for participants aged 18 to 59 years.}
 #' \item{SameSex}{Participant has had any kind of sex with a same sex partner. 
 #' Reported for participants aged 18 to 69 years ad \code{Yes} or \code{No}.}
-#' \item{SexOrientation}{participant's sexual orientation (self-described).    
-#' Reported for participants aged 18 to 59 years.
-#'  One of \code{Heterosexual}, \code{Homosexual}, \code{Bisexual}.}
+#' 	\item{Gender}{Sex of study participant	coded as \code{male} or \code{female}, maintained
+#' 	for backwards compatibility.}
 #' }
 #' 
 #' @section Weighting Variables (\code{NHANESraw} only):
 #' \describe{
-#'   \item{WTINT2YR, WTMEC2YR,  SDMVPSU,  SDMVSTRA}{Sample weighting variables.  
-#'   For more details see one of the following.
-#'   \itemize{
-#'   \item
-#'   \url{http://www.cdc.gov/Nchs/tutorials/environmental/orientation/sample_design/index.htm}
-#'   \item
-#'   \url{http://www.cdc.gov/nchs/nhanes/nhanes2009-2010/DEMO_F.htm#WTINT2YR} and 
-#'   \item
-#'   \url{http://www.cdc.gov/nchs/nhanes/nhanes2011-2012/DEMO_G.htm#WTINT2YR} 
-#'   }
-#'   }
-#' }
+#'   \item{WTINT2YR, WTMEC2YR,  SDMVPSU,  SDMVSTRA}{Sample weighting 
+#'   variables.  For more details see
+#'   \url{https://wwwn.cdc.gov/nchs/nhanes/tutorials/sampledesign.aspx}.
+#' }}
 #' 
 
 NA
